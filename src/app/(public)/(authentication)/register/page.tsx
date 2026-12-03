@@ -23,7 +23,6 @@ export default function RegisterPage() {
         </div>
       </div>
       <div className="relative hidden bg-muted lg:block">
-        {/* Next.js Optimized Image component */}
         <Image
           src="/register.jpg"
           alt="Register illustration"
