@@ -1,7 +1,6 @@
 import Logo from "@/assets/svg/Logo";
 import { RegisterForm } from "@/components/form/register-form";
 import Image from "next/image";
-
 import Link from "next/link";
 
 export default function RegisterPage() {
