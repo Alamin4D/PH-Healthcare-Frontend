@@ -3,6 +3,7 @@ import { RegisterForm } from "@/components/form/register-form";
 import Image from "next/image";
 import Link from "next/link";
 
+
 export default function RegisterPage() {
   return (
     <div className="grid min-h-svh lg:grid-cols-2">
