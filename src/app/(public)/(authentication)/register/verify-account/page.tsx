@@ -1,7 +1,6 @@
 import Logo from "@/assets/svg/Logo";
 import VerifyAccountForm from "@/components/form/verify-account-form";
 import Image from "next/image";
-
 import Link from "next/link";
 import { Suspense } from "react";
 

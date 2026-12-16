@@ -3,7 +3,6 @@ import Link from "next/link";
 import Image from "next/image";
 import Logo from "@/assets/svg/Logo";
 
-
 export default function LoginPage() {
   return (
     <div className="grid min-h-svh lg:grid-cols-2">
