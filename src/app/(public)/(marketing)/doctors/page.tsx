@@ -1,5 +1,4 @@
 import PublicDoctorList from "@/components/modules/doctors/doctor-list";
-
 export default function page() {
   return (
     <section className="mx-auto max-w-7xl px-4 py-8">
